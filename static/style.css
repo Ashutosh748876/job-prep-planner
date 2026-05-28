@@ -1,0 +1,71 @@
+body {
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+#output {
+    min-height: 100px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.progress {
+
+    height: 28px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    background: rgba(255,255,255,0.2);
+}
+
+.progress-bar {
+
+    font-weight: bold;
+
+    font-size: 15px;
+}
+.dashboard-card {
+
+    background: rgba(255,255,255,0.15);
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+
+    transform: translateY(-5px);
+
+    background: rgba(255,255,255,0.25);
+}
+
+.dashboard-card h3 {
+
+    font-size: 32px;
+
+    font-weight: bold;
+}
+
+.dashboard-card p {
+
+    margin-top: 10px;
+
+    font-size: 18px;
+}
